@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GreenHouse Plant Shop</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand" id="brandName">GreenHouse</div>
+    <nav> 
+      <button id="navHome" class="nav-btn">Home</button>
+      <button id="navProducts" class="nav-btn">Products</button>
+      <button id="navCart" class="nav-btn">Cart</button>
+      <div class="cart-icon" id="cartIcon">
+        🛒 <span id="cartCount">0</span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Landing Page -->
+  <main id="landing" class="page">
+    <div class="landing-content">
+      <h1>GreenHouse</h1>
+      <p class="subtitle">Bring life into your space — small plants, big smiles.</p>
+      <p class="about">
+        GreenHouse is a small local shop dedicated to clean, easy-care houseplants
+        for beginners and plant lovers. We choose healthy plants and give simple care tips.
+      </p>
+      <button id="getStartedBtn" class="primary">Get Started</button>
+    </div>
+  </main>
+
+  <!-- Products Page -->
+  <section id="products" class="page hidden">
+    <h2>Plant Collection</h2>
+    <div class="filters">
+      <span class="filter-label">Categories:</span>
+      <button class="category-btn" data-cat="All">All</button>
+      <button class="category-btn" data-cat="Foliage">Foliage</button>
+      <button class="category-btn" data-cat="Succulents">Succulents</button>
+      <button class="category-btn" data-cat="Hanging">Hanging</button>
+    </div>
+
+    <div id="productGrid" class="grid"></div>
+  </section>
+
+  <!-- Cart Page -->
+  <section id="cart" class="page hidden">
+    <h2>Your Cart</h2>
+    <div id="cartItems"></div>
+
+    <div class="cart-summary">
+      <div>Total items: <span id="totalItems">0</span></div>
+      <div>Total cost: ₱<span id="totalCost">0.00</span></div>
+    </div>
+
+    <div class="cart-actions">
+      <button id="continueShopping" class="secondary">Continue shopping</button>
+      <button id="checkoutBtn" class="primary">Checkout</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
